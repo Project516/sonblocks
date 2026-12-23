@@ -7,7 +7,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
@@ -44,7 +44,7 @@ public class RegistryHandler {
                 () -> BlockBehaviour.Properties.of()
                         .mapColor(MapColor.METAL)
                         .strength(5.0f, 6.0f)
-                        .sound(SoundType.METAL)
+                        .sound(BlockSoundSets.METAL)
                         .requiresCorrectToolForDrops());
         ITEMS.registerSimpleBlockItem(name, block, () -> new Item.Properties());
         return block;
