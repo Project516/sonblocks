@@ -3,7 +3,6 @@ package dev.project516.sonblocks;
 import dev.project516.sonblocks.util.RegistryHandler;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 
 @Mod(SonBlocks.MOD_ID)
 public class SonBlocks {
@@ -11,9 +10,5 @@ public class SonBlocks {
 
     public SonBlocks(IEventBus modEventBus) {
         RegistryHandler.register(modEventBus);
-        modEventBus.addListener(this::setup);
-    }
-
-    private void setup(final FMLCommonSetupEvent event) {
     }
 }
